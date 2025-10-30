@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}
+\usepackage{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\geometry{margin=1in}
+\setlength{\parskip}{1em}
+\renewcommand{\baselinestretch}{1.2}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{SkyNest}
+\lhead{UAV Child Transport Policy Manual}
+\rfoot{\thepage}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{
+    \vspace{2cm}
+    \includegraphics[width=0.3\textwidth]{skynest_logo.png}\
+
+\[1em]
+    \Huge SkyNest UAV Child Transport Service\\
+    \Large Parent \& School Policy Manual\
+
+\[2em]
+    \normalsize Draft Version 1.0
+}
+\author{SkyNest Operations Team}
+\date{\today}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\newpage
+
+\tableofcontents
+\newpage
+
+% --- Begin your content here ---
+% Paste your existing LaTeX content below this line
+% (Starting from \section{Safety \& Security Principles}...)
+
+% Example:
+\section{Safety \& Security Principles}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Child Safety First}: UAV pods eliminate road-crossing risks by providing direct aerial transport from home to school.
+    \item \textbf{Secure Seating}: Each pod auto-seats the child using age-appropriate harnesses and biometric verification.
+    \item \textbf{Enticement Protocols}: Toys and candies are used to encourage boarding, but never substitute for parental consent or safety checks.
+    \item \textbf{Emergency Return Protocol}: If release conditions are not met at home, the child is automatically flown back to school.
+\end{itemize}
+
+% (Continue with the rest of your sections...)
+
+% --- End content
